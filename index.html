@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everforest 2.0 · Wallpapers &amp; palette</title>
+<style>
+*{box-sizing:border-box}body{background:#101d22;color:#fff0d2;margin:0;font:16px system-ui,sans-serif;--mint:#8bd2bb;--soft:#b1bfb0;--line:#34474a}
+main{width:min(90%,1440px);margin:auto}button,a{cursor:pointer;background:none;color:inherit;border:none;padding:0;text-decoration:none;font:inherit}button:hover,a:hover{color:var(--mint)}:focus-visible{outline:2px solid #efa47e;outline-offset:4px}
+.row,nav,.tools,footer,.brand,.pair{display:flex;align-items:center;gap:14px}nav,footer,.row{justify-content:space-between}
+nav{padding:24px 0;font-size:14px}
+.brand{font:23px Georgia,serif;letter-spacing:-.5px;gap:8px}.brand svg,footer svg{color:var(--mint);width:28px;height:30px}i{color:var(--mint)}
+h1,h2,h3{font:400 clamp(44px,6vw,94px)/1.06 Georgia,'Liberation Serif',serif;letter-spacing:-.047em;margin:0}
+.title{margin:clamp(30px,3vw,52px) 0;align-items:end}.title small{padding-bottom:8px}
+small,.mono,.num{font:12px ui-monospace,'Liberation Mono',monospace;letter-spacing:1.6px;text-transform:uppercase;color:var(--mint)}
+.feature{display:grid;grid-template-columns:minmax(0,2.65fr) minmax(255px,1fr);gap:4%;align-items:center}
+#open{cursor:zoom-in;position:relative}.art{width:100%;height:auto;display:block;border-radius:13px}
+.expand{position:absolute;bottom:14px;right:14px;border-radius:9px;padding:10px;background:#101d22b0;display:flex}
+svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+h2{font-size:clamp(34px,3vw,53px);margin:18px 0}
+p{color:var(--soft);line-height:1.65;font-size:clamp(15px,1.14vw,19px);max-width:35ch;margin:0 0 26px;text-wrap:pretty}
+.save{display:inline-flex;align-items:center;gap:9px;font-size:14px;color:var(--mint)}
+.tools{border-top:1px solid var(--line);margin-top:30px;padding-top:24px;justify-content:space-between}
+.round{width:42px;height:42px;border-radius:50%;border:1px solid #486064;display:grid;place-items:center}.round:hover{background:#2c3d40}
+#size{color:var(--soft);letter-spacing:.4px}
+h3{font-size:34px;letter-spacing:-.025em}.section{margin:48px 0 22px}.section span{font-size:13px;color:#b1bfb0}
+#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 20px}
+.thumb{text-align:left;font-size:15px}.thumb .art{margin-bottom:14px;border-radius:8px}.thumb:hover img,.thumb[aria-current=true] img{outline:2px solid var(--mint);outline-offset:4px}.thumb[aria-current=true]{color:var(--mint)}.num{margin-right:10px;letter-spacing:0;color:#859b92}
+footer{margin-top:45px;border-top:1px solid var(--line);font-size:14px;padding:26px 0;color:var(--soft)}
+dialog{max-width:none;max-height:none;width:100%;height:100%;border:0;background:#091315;color:#fff0d2;padding:0}dialog[open]{display:flex;align-items:center;justify-content:center;flex-direction:column}body:has(dialog[open]){overflow:hidden}
+#large{max-width:100%;max-height:calc(100dvh - 84px);display:block}dialog .row{width:min(94%,1400px);padding:14px 0}
+@media(max-width:1000px){#grid{grid-template-columns:repeat(3,1fr)}.title small{display:none}.feature{grid-template-columns:minmax(0,2fr) 240px}.tools{margin-top:16px;padding-top:14px}h2{margin:12px 0}p{margin-bottom:16px}}
+@media(max-width:760px){.feature{display:block}.info{margin-top:22px}p{max-width:none}.section span{display:none}#grid{grid-template-columns:repeat(2,1fr);gap:22px 14px}.thumb{font-size:13px}.num{margin-right:6px}.section{margin-top:32px}.title{margin:24px 0}h1{font-size:9.6vw}.brand{font-size:20px}nav{padding:16px 0}.pair{gap:8px}.round{width:36px;height:36px}dialog .row{font-size:13px}.row{gap:6px}#grid img{margin-bottom:9px}}
+:root{color-scheme:dark;--ink:#101d22;--cream:#fff0d2;--mint:#8bd2bb;--dim:#b1bfb0;--line:#34474a}
+.export{position:relative}
+#export{background:var(--mint);color:var(--ink);padding:12px 18px;border-radius:9px;font-weight:650}#export:hover{background:#9ce4c7}
+#downloads{position:absolute;top:calc(100% + 8px);right:0;background:#202e32;padding:6px;border-radius:10px;box-shadow:0 10px 30px #101d2288;z-index:3;border:1px solid #486064}
+#downloads a{padding:12px;border-radius:5px;white-space:nowrap}#downloads a:hover{background:#2c3d40}
+.format{font-size:12px;display:flex;background:#182529;border:1px solid var(--line);padding:4px;border-radius:10px}
+.format button{padding:9px 15px;border-radius:6px;color:var(--dim)}.format button:hover{color:white}.format button[aria-pressed=true]{color:var(--ink);background:var(--mint);font-weight:700}
+.group{margin-bottom:34px}.group h3{font:500 15px system-ui;margin:0 0 14px;color:#e1d6bc}
+.grid{display:grid;grid-template-columns:repeat(var(--count),minmax(0,1fr));gap:12px}
+.tile{background:var(--tile);color:var(--fg);position:relative;border-radius:12px;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:6px;padding:16px 14px;min-height:clamp(138px,12vw,177px);box-shadow:inset 0 0 0 1px #ffffff17;transition:transform .18s;overflow:hidden}
+.tile:hover{transform:translateY(-4px)}.tile svg{position:absolute;top:14px;right:14px;width:16px;opacity:.62}.tile:hover svg{opacity:1}
+.tile b{font-size:15px;font-weight:600}.tile code{font-size:clamp(11px,1vw,14px);letter-spacing:.02em;text-align:left;opacity:1;overflow-wrap:anywhere}
+body.alt .tile code{font-size:12px;letter-spacing:-.03em}
+.note{font-size:13px;color:var(--dim);margin-right:14px}.note svg{width:16px}
+.demo{border-top:1px solid var(--line);margin-top:52px;padding:40px 0;display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:32px}
+.demo p{color:var(--dim);line-height:1.6}.dots{display:flex;gap:12px;flex-wrap:wrap}.dots button{height:25px;width:25px;border-radius:50%;background:var(--dot)}
+.dots button[aria-pressed=true]{outline:2px solid var(--dot);outline-offset:3px}
+.editor{background:#202e32;border-radius:14px;border:1px solid var(--line);overflow:hidden;min-width:0}
+.file{background:#182529;font-size:13px;color:var(--active)}.file span{border-top:2px solid var(--active);padding:14px 22px;background:#202e32}
+pre{line-height:1.9;color:#e1d6bc;padding:8px 24px;overflow:auto;font-size:clamp(12px,1.2vw,17px)}
+pre i{color:#859b92;font-style:normal}pre em{color:var(--active);font-style:normal}pre b{color:#a9cb87;font-weight:400}pre u{text-decoration:none;color:#d99bb8}
+footer>a{justify-self:end}footer{display:grid;grid-template-columns:1fr auto 1fr;padding:26px 0 38px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+#toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:var(--cream);color:var(--ink);padding:14px 22px;border-radius:10px;font-size:14px;box-shadow:0 4px 26px #0005;white-space:nowrap}#toast:empty{display:none}
+@media(max-width:1120px){.grid{grid-template-columns:repeat(4,1fr)}.six{grid-template-columns:repeat(3,1fr)}.note{display:none}}
+
+#grid img,#hero{aspect-ratio:16/9;object-fit:cover}
+.flex,.between,#palette button,#downloads a{display:flex;align-items:center;gap:10px}
+.between{justify-content:space-between}
+nav .flex{gap:24px}
+#palette{border-top:1px solid var(--line);margin-top:54px;padding-top:36px}
+#palette h2{margin:0;letter-spacing:-.035em}
+#palette .between{margin-bottom:30px}
+#palette .tile{color:var(--fg);gap:6px;align-items:flex-start;text-align:left}
+#palette .demo{padding-bottom:0}
+#palette .demo p{max-width:none;font-size:16px;margin:16px 0}
+.format,.mono,code,pre{font-family:ui-monospace,'Liberation Mono',monospace}
+@media(max-width:1120px){.flex.note{display:none}}
+.file.mono{text-transform:none;letter-spacing:0}
+#export{font-size:14px}
+#downloads{font-size:14px}
+@media(max-width:760px){
+nav .flex{gap:14px;font-size:13px}nav .repo,.section .hint{display:none}
+#palette .between{flex-wrap:wrap;gap:14px}
+.format button{padding:8px 10px}.demo{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.tile{min-height:126px;padding:12px 10px}.tile code{font-size:13px}pre{padding:6px 12px}
+#export{padding:10px 12px;font-size:13px}
+}
+@media(max-width:390px){nav .flex{gap:10px;font-size:12px}.brand{gap:4px;font-size:18px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+header{position:relative;isolation:isolate;background:#15272a;overflow:hidden}
+#land{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;z-index:-2}
+header:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101d22e8, #101d2288 32%, transparent 68%),linear-gradient(#101d2299,transparent 31%,transparent 60%,#101d22b8)}
+.hero{min-height:clamp(290px,24vw,390px);display:flex;flex-direction:column;justify-content:center;padding-bottom:20px}
+.hero h1{font-size:clamp(65px,8vw,122px);letter-spacing:-.057em;line-height:1.1}.hero h1{text-shadow:0 2px 18px #101d2255}.hero h1 i{color:var(--mint);font-weight:400;font-size:.78em}
+.hero p{color:#f0e8d2;line-height:1.6;font-size:clamp(16px,1.28vw,20px);margin:16px 0 0;max-width:26em;text-shadow:0 1px 5px #101d22}
+.bottom{padding-bottom:26px}.tag,#scene{font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+.tag{color:var(--mint)}.tag:before{content:'';width:26px;height:1px;background:currentColor}
+#scene{margin-right:8px;text-shadow:0 1px 4px black}
+header .round{justify-content:center;border-radius:50%;width:38px;height:38px;border:1px solid #fff0d273;background:#101d2255}header .round:hover{background:#202e32}
+
+.wrap{width:min(90%,1440px);margin:auto}
+#scene,.tag{font-family:ui-monospace,monospace}
+.hero p{margin:16px 0 0}
+#palette{border:0;margin:0;padding:42px 0}
+#wallpapers{border-top:1px solid var(--line);padding-top:42px;margin-top:0}
+.title h2{font-size:clamp(44px,6vw,94px);margin:0}
+@media(max-width:760px){
+.hero{min-height:275px}.hero h1{font-size:14vw}.hero p{font-size:15px;max-width:20em}
+.title h2{font-size:9.6vw}.bottom .tag{display:none}.bottom{justify-content:flex-end}
+#land{object-position:78% 50%}header:before{background:linear-gradient(90deg,#101d22ce,#101d2244),linear-gradient(#101d22bb,transparent 25%,#101d2277 65%,#101d22bb)}
+#scene{font-size:11px;letter-spacing:1px;margin:0}
+}
+@media(max-width:370px){nav .flex{gap:8px;font-size:11px}.brand{font-size:16px}}
+</style></head><body>
+<svg style="display:none"><symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4q0-1-2-1H5Q3 3 3 5v8q0 2 2 2h.5"/></symbol>
+</svg>
+<header id="top"><img id="land" alt=""><div class="wrap"><nav><div class="brand"><svg viewBox="0 0 32 32"><path id="brand-tree" d="M16 1 8 13h4L5 22h5l-5 6h22l-5-6h5l-7-9h4Z M16 11v20m-5-13 5 5 5-5"/></svg>Everforest <i>2.0</i></div><div class="flex"><a href="#palette">Palette</a><a href="#wallpapers">Wallpapers</a><a class="repo" href="https://github.com/jopesh/omarchy-everforest-2.0-theme">GitHub ↗</a></div></nav>
+<div class="hero"><h1>Alpine <i>hues</i></h1><p>Deep pine shadows, soft mint greens, and the last warm light on the peaks.</p></div>
+<div class="between bottom"><span class="flex tag">Dark theme &nbsp; / &nbsp; 25 colors &nbsp; / &nbsp; 7 wallpapers</span>
+<div class="flex"><button id="scene" aria-live="polite" title="View full wallpaper"></button><button class="round" id="prev" aria-label="Previous wallpaper"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><button class="round" id="next" aria-label="Next wallpaper"><svg><use href="#arrow"/></svg></button></div></div></div></header>
+<main><section id="palette"><div class="between"><h2>Palette</h2><div class="export"><button id="export" aria-expanded="false" aria-controls="downloads"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Export palette</button><div id="downloads" hidden></div></div></div><div class="between"><span class="mono">25 colors</span><div class="flex"><span class="flex note"><svg><use href="#copy"/></svg>Click a color to copy</span><div class="format" role="group" aria-label="Color format"><button aria-pressed="true">HEX</button><button aria-pressed="false">RGB</button><button aria-pressed="false">HSL</button></div></div></div>
+<div id="groups"></div>
+<section class="demo"><div><h2>In the editor</h2><p>Try a different accent in the code preview.</p><div class="dots" role="group" aria-label="Editor accent"></div></div>
+<div class="editor" style="--active:#8bd2bb"><div class="flex file mono"><span>forest.js</span></div>
+<pre><i>// A quiet morning by the lake</i>
+<u>const</u> <em>forest</em> = {
+  sky: <b>'daybreak'</b>,
+  trees: [<b>'fir'</b>, <b>'pine'</b>],
+  mist: <u>true</u>
+}
+
+<em>render</em>(forest)</pre></div></section>
+
+</section><div class="row title" id="wallpapers"><h2>From canopy <i>to lake</i></h2><small>Seven views of one valley</small></div>
+<section class="feature" id="view"><button id="open" aria-label="Enlarge wallpaper"><img id="hero" class="art" alt=""><span class="expand"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></button>
+<div class="info"><div aria-live="polite"><small id="chapter"></small><h2 id="name"></h2><p id="story"></p></div>
+<div class="actions"><a id="save" class="save" download><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download 5K WebP</a></div>
+<div class="tools"><div class="pair"></div><span class="mono" id="size"></span></div></div></section>
+<div class="row section" id="route"><h3>The route</h3><span>Use ← and → to move between scenes</span></div>
+<div id="grid"></div><footer><span>Made by <a href="https://github.com/jopesh">jopesh</a></span><svg aria-hidden="true" viewBox="0 0 32 32"><use href="#brand-tree"/></svg><a href="#top">Back to top ↑</a></footer></main>
+<div id="toast" role="status"></div>
+<dialog aria-label="Wallpaper preview"><img id="large" alt=""><div class="row"><span id="caption" aria-live="polite"></span><div class="pair"><button id="close" class="round" aria-label="Close preview">✕</button></div></div></dialog>
+<script>
+const source="mode = \"dark\"\n\naccent = \"#8bd2bb\"\nselection = \"#3b5556\"\nmuted = \"#486064\"\n\nbackground = \"#202e32\"\ndark_background = \"#182529\"\ndarker_background = \"#101d22\"\nlighter_background = \"#2c3d40\"\n\nforeground = \"#e1d6bc\"\ndark_foreground = \"#859b92\"\nlight_foreground = \"#b1bfb0\"\nbright_foreground = \"#fff0d2\"\n\nred = \"#ed8884\"\nyellow = \"#e6c382\"\norange = \"#efa47e\"\ngreen = \"#a9cb87\"\ncyan = \"#80cbb0\"\nblue = \"#83bccc\"\nmagenta = \"#d99bb8\"\nbrown = \"#b38b73\"\n\nbright_red = \"#ffa49a\"\nbright_yellow = \"#f7dc9e\"\nbright_green = \"#c4e39d\"\nbright_cyan = \"#9ce4c7\"\nbright_blue = \"#a2d5e4\"\nbright_magenta = \"#f0b7d0\"\n", scenes=[
+  [
+    "Tree Tops",
+    "1-Tree-Tops.webp",
+    "previews/1-Tree-Tops.webp",
+    5120,
+    2880
+  ],
+  [
+    "Above the Firs",
+    "2-Above-the-Firs.webp",
+    "previews/2-Above-the-Firs.webp",
+    5120,
+    2880
+  ],
+  [
+    "High Saddle",
+    "3-High-Saddle.webp",
+    "previews/3-High-Saddle.webp",
+    5120,
+    2880
+  ],
+  [
+    "First Glimpse",
+    "4-First-Glimpse.webp",
+    "previews/4-First-Glimpse.webp",
+    5120,
+    2880
+  ],
+  [
+    "Daybreak",
+    "5-Daybreak.webp",
+    "previews/5-Daybreak.webp",
+    5120,
+    2880
+  ],
+  [
+    "Alpenglow Prism",
+    "6-Alpenglow-Prism.webp",
+    "previews/6-Alpenglow-Prism.webp",
+    5120,
+    2880
+  ],
+  [
+    "Nightfall Prism",
+    "7-Nightfall-Prism.webp",
+    "previews/7-Nightfall-Prism.webp",
+    5120,
+    2880
+  ]
+], $=s=>document.querySelector(s);
+const notes=[
+'Mist winds between the ridges below the first light in the east.',
+'From above, the valleys look like rivers of mist. A few firs catch the sun.',
+'Three wind-bent firs mark the pass. Beyond them, the first light reaches the Alpenglow peaks.',
+'The lake comes into view between the trees. A single window glows at the far tip of the wooded island.',
+'At shore level, the island is a low line of firs. The cabin light still shines through the morning mist.',
+'From the western shore, the snow turns coral above the cabin roof.',
+'Farther along the shore, the island slips to the left. Moonlight traces the same ridge.'
+];
+const palette=Object.fromEntries([...source.matchAll(/^(\w+) = "(#\w+)"/gm)].map(m=>[m[1],m[2]]));
+let format='HEX',timer;
+const labels=['Canopy','Canopy','Ridgeline','Overlook','Lakeside','Lakeside','Lakeside'];
+const num=i=>String(i+1).padStart(2,'0'),dialog=$('dialog');
+let pos=0;
+function select(i){
+ pos=(i+scenes.length)%scenes.length;
+ const [name,file,source,w,h]=scenes[pos];
+ $('#chapter').textContent=num(pos)+' / '+String(scenes.length).padStart(2,'0')+'  ·  '+labels[pos];
+ $('#name').textContent=name;$('#story').textContent=notes[pos];$('#save').href='wallpapers/'+file;$('#save').download=file;
+ $('#size').textContent=w+' × '+h;$('#caption').textContent=num(pos)+' · '+name;
+ for(let id of ['#hero','#large']){$(id).src=source;$(id).alt=name}
+
+ Array.from($('#grid').children).forEach((b,j)=>b.setAttribute('aria-current',j===pos))
+}
+ scenes.forEach(([name,file,src],i)=>{
+ const b=document.createElement('button');b.className='thumb';b.innerHTML='<img class="art" alt=""><span class="num">'+num(i)+'</span>'+name;b.firstChild.src=src;
+ b.onclick=()=>{select(i);$('#view').scrollIntoView({block:'center'});$('#open').focus({preventScroll:true})};$('#grid').append(b)
+});
+for(const pair of document.querySelectorAll('.pair')){
+ pair.insertAdjacentHTML('afterbegin','<button class="round" aria-label="Previous scene"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><button class="round" aria-label="Next scene"><svg><use href="#arrow"/></svg></button>');
+ pair.children[0].onclick=()=>select(pos-1);pair.children[1].onclick=()=>select(pos+1)
+}
+$('#open').onclick=()=>dialog.showModal();$('#close').onclick=()=>dialog.close();$('#large').onclick=()=>dialog.close();
+document.addEventListener('keydown',e=>{if((dialog.open||$("#view").getBoundingClientRect().top<innerHeight && $("#grid").getBoundingClientRect().bottom>0 && !e.target.closest("header,#palette"))&&!e.altKey&&!e.metaKey&&['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();select(pos+(e.key==='ArrowLeft'?-1:1))}});
+select(0);
+let cover=5;
+function showCover(i){
+ cover=(i+scenes.length)%scenes.length;
+ $('#land').src=scenes[cover][2];
+ $('#scene').textContent=num(cover)+' / 07 · '+scenes[cover][0];
+}
+showCover(cover);
+$('#prev').onclick=()=>showCover(cover-1);
+$('#next').onclick=()=>showCover(cover+1);
+$('#scene').onclick=()=>{select(cover);dialog.showModal()};
+
+function color(hex){
+ if(format==='HEX')return hex.toUpperCase();
+ const rgb=hex.slice(1).match(/../g).map(v=>parseInt(v,16));
+ if(format==='RGB')return 'rgb('+rgb.join(' ')+')';
+ const [r,g,b]=rgb.map(v=>v/255),hi=Math.max(r,g,b),lo=Math.min(r,g,b),d=hi-lo,l=(hi+lo)/2;
+ const h=!d?0:hi===r?(g-b)/d:hi===g?2+(b-r)/d:4+(r-g)/d;
+ const s=d?d/(1-Math.abs(2*l-1)):0;
+ return 'hsl('+Math.round((360+h*60)%360)+' '+Math.round(s*100)+'% '+Math.round(l*100)+'%)';
+}
+async function copyValue(v){
+ try{await navigator.clipboard.writeText(v)}catch{
+ const el=document.createElement('textarea');el.value=v;el.style='position:fixed;opacity:0';document.body.append(el);el.select();
+ const ok=document.execCommand('copy');el.remove();if(!ok){prompt('Copy this color',v);return}
+ }
+ clearTimeout(timer);$('#toast').textContent='Copied '+v;timer=setTimeout(()=>$('#toast').textContent='',1800)
+}
+const hues='red orange yellow green cyan blue magenta brown';
+const groups=[['Core colors',hues],['Bright colors','bright_red bright_yellow bright_green bright_cyan bright_blue bright_magenta'],['Interface','darker_background dark_background background lighter_background selection muted accent'],['Foreground','dark_foreground light_foreground foreground bright_foreground']];
+const label=k=>k.replaceAll('_',' ').replace(/^./,c=>c.toUpperCase());
+for(const [title,keys] of groups){
+ const section=document.createElement('section'), list=keys.split(' ');
+ section.className='group';section.innerHTML='<h3>'+title+'</h3><div class="grid '+(list.length===6?'six':'')+'" style="--count:'+list.length+'"></div>';
+ for(const k of list){
+  const t=document.createElement('button'),hex=palette[k];
+  t.className='tile';t.dataset.key=k;t.title='Copy '+label(k);
+  t.style.setProperty('--tile',hex);t.style.setProperty('--fg',title==='Interface'&&k!=='accent'?'var(--cream)':'var(--ink)');
+  t.innerHTML='<svg aria-hidden="true"><use href="#copy"/></svg><b>'+label(k)+'</b><code></code>';
+  t.onclick=()=>copyValue(color(hex));section.lastChild.append(t)
+ }
+ $('#groups').append(section)
+}
+function update(){
+ document.body.classList.toggle('alt',format!=='HEX');
+ for(const t of document.querySelectorAll('.tile'))t.lastChild.textContent=color(palette[t.dataset.key]);
+ for(const b of document.querySelectorAll('.format button'))b.setAttribute('aria-pressed',b.textContent===format)
+}
+update();for(const b of document.querySelectorAll('.format button'))b.onclick=()=>{format=b.textContent;update()};
+for(const k of ('accent '+hues).split(' ')){
+ const b=document.createElement('button');b.style.setProperty('--dot',palette[k]);b.title=label(k);b.setAttribute('aria-label',label(k));b.setAttribute('aria-pressed',k==='accent');
+ b.onclick=()=>{$('.editor').style.setProperty('--active',palette[k]);for(const d of $('.dots').children)d.setAttribute('aria-pressed',d===b)};
+ $('.dots').append(b)
+}
+const css=':root {\n'+Object.entries(palette).map(([k,v])=>'  --ef-'+k.replaceAll('_','-')+': '+v+';').join('\n')+'\n}\n';
+for(const [title,file,data] of [['CSS variables','everforest-2.0.css',css],['Original TOML','colors.toml',source],['JSON colors','everforest-2.0.json',JSON.stringify(palette,null,2)]]){
+ const a=document.createElement('a');a.textContent=title;a.download=file;a.href=URL.createObjectURL(new Blob([data],{type:'text/plain'}));$('#downloads').append(a)
+}
+function menu(open){$('#downloads').hidden=!open;$('#export').setAttribute('aria-expanded',open)}
+$('#export').onclick=()=>menu($('#downloads').hidden);
+document.addEventListener('click',e=>{if(!e.target.closest('#export'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#downloads').hidden){menu(false);$('#export').focus()}});
+</script></body></html>
