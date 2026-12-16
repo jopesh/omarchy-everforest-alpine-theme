@@ -27,3 +27,7 @@ Follow the mist through the firs, over the pass and down to the lake. Each of th
 | ![The island seen from the ridge](backgrounds/4-First-Glimpse.webp) | ![The cabin at dawn](backgrounds/5-Daybreak.webp) |
 | **Alpenglow Prism** | **Nightfall Prism** |
 | ![Sunlit peaks reflected in the lake](backgrounds/6-Alpenglow-Prism.webp) | ![Moonlight on the lake](backgrounds/7-Nightfall-Prism.webp) |
+
+## License
+
+[MIT](LICENSE) © 2026 jopesh
