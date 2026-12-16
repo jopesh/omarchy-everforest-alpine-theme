@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Everforest 2.0 · Wallpapers &amp; palette</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="canonical" href="https://jopesh.github.io/omarchy-everforest-2.0-theme/">
 <meta name="description" content="Explore 25 colors and download seven 5K wallpapers, from misty firs to a moonlit lake.">
 <meta property="og:type" content="website">
@@ -151,7 +152,7 @@ header .round{justify-content:center;border-radius:50%;width:38px;height:38px;bo
 #scene{font-size:11px;letter-spacing:1px;margin:0}
 }
 @media(max-width:370px){nav .flex{gap:8px;font-size:11px}.brand{font-size:16px}}
-#install{margin-top:48px;padding-top:36px;border-top:1px solid var(--line)}
+#install{padding:36px 0;border-bottom:1px solid var(--line)}
 #install h2{margin:0}
 #install p{font-size:16px;max-width:none;margin:14px 0 22px;color:var(--dim)}
 .command{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;padding:18px 22px;background:#182529;border:1px solid var(--line);border-radius:14px}
@@ -163,11 +164,18 @@ header .round{justify-content:center;border-radius:50%;width:38px;height:38px;bo
 </style></head><body>
 <svg style="display:none"><symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4q0-1-2-1H5Q3 3 3 5v8q0 2 2 2h.5"/></symbol>
 </svg>
-<header id="top"><img id="land" alt=""><div class="wrap"><nav><div class="brand"><svg viewBox="0 0 32 32"><path id="brand-tree" d="M16 1 8 13h4L5 22h5l-5 6h22l-5-6h5l-7-9h4Z M16 11v20m-5-13 5 5 5-5"/></svg>Everforest <i>2.0</i></div><div class="flex"><a href="#palette">Palette</a><a href="#wallpapers">Wallpapers</a><a href="#install">Install</a><a class="repo" href="https://github.com/jopesh/omarchy-everforest-2.0-theme">GitHub ↗</a></div></nav>
+<header id="top"><img id="land" alt=""><div class="wrap"><nav><div class="brand"><svg viewBox="0 0 32 32"><path id="brand-tree" d="M16 1 8 13h4L5 22h5l-5 6h22l-5-6h5l-7-9h4Z M16 11v20m-5-13 5 5 5-5"/></svg>Everforest <i>2.0</i></div><div class="flex"><a href="#install">Install</a><a href="#palette">Palette</a><a href="#wallpapers">Wallpapers</a><a class="repo" href="https://github.com/jopesh/omarchy-everforest-2.0-theme">GitHub ↗</a></div></nav>
 <div class="hero"><h1>Alpine <i>hues</i></h1><p>Deep pine shadows, soft mint greens, and the last warm light on the peaks.</p></div>
 <div class="between bottom"><span class="flex tag">Dark theme &nbsp; / &nbsp; 25 colors &nbsp; / &nbsp; 7 wallpapers</span>
 <div class="flex"><button id="scene" aria-live="polite" title="View full wallpaper"></button><button class="round" id="prev" aria-label="Previous wallpaper"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><button class="round" id="next" aria-label="Next wallpaper"><svg><use href="#arrow"/></svg></button></div></div></div></header>
-<main><section id="palette"><div class="between"><h2>Palette</h2><div class="export"><button id="export" aria-expanded="false" aria-controls="downloads"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Export palette</button><div id="downloads" hidden></div></div></div><div class="between"><span class="mono">25 colors</span><div class="flex"><span class="flex note"><svg><use href="#copy"/></svg>Click a color to copy</span><div class="format" role="group" aria-label="Color format"><button aria-pressed="true">HEX</button><button aria-pressed="false">RGB</button><button aria-pressed="false">HSL</button></div></div></div>
+<main>
+<section id="install">
+<h2>Install on <i>Omarchy</i></h2>
+<p>Run this command in your terminal to install and apply Everforest 2.0.</p>
+<div class="command"><code>omarchy theme install https://github.com/jopesh/omarchy-everforest-2.0-theme</code>
+<button class="flex" id="copyInstall"><svg aria-hidden="true"><use href="#copy"/></svg>Copy command</button></div>
+</section>
+<section id="palette"><div class="between"><h2>Palette</h2><div class="export"><button id="export" aria-expanded="false" aria-controls="downloads"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Export palette</button><div id="downloads" hidden></div></div></div><div class="between"><span class="mono">25 colors</span><div class="flex"><span class="flex note"><svg><use href="#copy"/></svg>Click a color to copy</span><div class="format" role="group" aria-label="Color format"><button aria-pressed="true">HEX</button><button aria-pressed="false">RGB</button><button aria-pressed="false">HSL</button></div></div></div>
 <div id="groups"></div>
 <section class="demo"><div><h2>In the editor</h2><p>Try a different accent in the code preview.</p><div class="dots" role="group" aria-label="Editor accent"></div></div>
 <div class="editor" style="--active:#8bd2bb"><div class="flex file mono"><span>forest.js</span></div>
@@ -187,12 +195,7 @@ header .round{justify-content:center;border-radius:50%;width:38px;height:38px;bo
 <div class="tools"><div class="pair"></div><span class="mono" id="size"></span></div></div></section>
 <div class="row section" id="route"><h3>The route</h3><span>Use ← and → to move between scenes</span></div>
 <div id="grid"></div>
-<section id="install">
-<h2>Install on <i>Omarchy</i></h2>
-<p>Run this command in your terminal to install and apply Everforest 2.0.</p>
-<div class="command"><code>omarchy theme install https://github.com/jopesh/omarchy-everforest-2.0-theme</code>
-<button class="flex" id="copyInstall"><svg aria-hidden="true"><use href="#copy"/></svg>Copy command</button></div>
-</section>
+
 <footer><span>Made by <a href="https://github.com/jopesh">jopesh</a></span><svg aria-hidden="true" viewBox="0 0 32 32"><use href="#brand-tree"/></svg><a href="#top">Back to top ↑</a></footer></main>
 <div id="toast" role="status"></div>
 <dialog aria-label="Wallpaper preview"><img id="large" alt=""><div class="row"><span id="caption" aria-live="polite"></span><div class="pair"><button id="close" class="round" aria-label="Close preview">✕</button></div></div></dialog>
