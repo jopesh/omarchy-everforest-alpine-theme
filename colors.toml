@@ -1,31 +1,56 @@
 mode = "dark"
 
+# Alpine Mint
 accent = "#8bd2bb"
+# Moss Creek
 selection = "#3b5556"
+# Mountain Slate
 muted = "#486064"
 
+# Black Spruce
 background = "#202e32"
+# Deep Timber
 dark_background = "#182529"
+# Midnight Tarn
 darker_background = "#101d22"
+# Pine Shadow
 lighter_background = "#2c3d40"
 
+# Birch Bark
 foreground = "#e1d6bc"
+# Sagebrush
 dark_foreground = "#859b92"
+# Silver Lichen
 light_foreground = "#b1bfb0"
+# First Light
 bright_foreground = "#fff0d2"
 
+# Rowan Berry
 red = "#ed8884"
+# Golden Larch
 yellow = "#e6c382"
+# Amber Ridge
 orange = "#efa47e"
+# Meadow Moss
 green = "#a9cb87"
+# Glacier Lake
 cyan = "#80cbb0"
+# Blue Spruce
 blue = "#83bccc"
+# Wild Heather
 magenta = "#d99bb8"
+# Cedarwood
 brown = "#b38b73"
 
+# Alpenglow
 bright_red = "#ffa49a"
+# Summit Gold
 bright_yellow = "#f7dc9e"
+# Spring Fern
 bright_green = "#c4e39d"
+# Meltwater
 bright_cyan = "#9ce4c7"
+# Morning Frost
 bright_blue = "#a2d5e4"
+# Alpine Rose
 bright_magenta = "#f0b7d0"
