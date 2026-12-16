@@ -1,6 +1,6 @@
 # Everforest Alpine
 
-A darker take on [sainnhe’s Everforest](https://github.com/sainnhe/everforest) for [Omarchy](https://omarchy.org/), with deep blue-greens, warm cream text and mint accents.
+A darker take on [sainnhe’s Everforest](https://github.com/sainnhe/everforest) for [Omarchy](https://omarchy.org/), with seven animated wallpapers and a palette that runs from deep pine to soft mint.
 
 [Explore the palette and download all seven 5K wallpapers](https://everforest-alpine.pages.dev/)
 
