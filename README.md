@@ -1,16 +1,18 @@
-# Everforest 2.0
+# Everforest Alpine
 
 A darker take on [Everforest](https://github.com/sainnhe/everforest) for [Omarchy](https://omarchy.org/), with deep blue-greens, warm cream text and mint accents.
 
-[Explore the palette and download all seven 5K wallpapers](https://jopesh.github.io/omarchy-everforest-2.0-theme/)
+[Explore the palette and download all seven 5K wallpapers](https://jopesh.github.io/omarchy-everforest-alpine-theme/)
 
-![Everforest 2.0 in Neovim, btop, the terminal and Files](preview.png)
+![Everforest Alpine in Neovim, btop, the terminal and Files](preview.png)
 
 ## Install
 
 ```sh
-omarchy theme install https://github.com/jopesh/omarchy-everforest-2.0-theme
+omarchy theme install https://github.com/jopesh/omarchy-everforest-alpine-theme
 ```
+
+Already using Everforest 2.0? Run the command above to install Everforest Alpine alongside it. Your old installation and any local edits will stay in place.
 
 ## Wallpapers
 
