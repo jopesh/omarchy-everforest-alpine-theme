@@ -98,7 +98,10 @@ body.alt .tile code{font-size:12px;letter-spacing:-.03em}
 .demo p{color:var(--dim);line-height:1.6}.dots{display:flex;gap:12px;flex-wrap:wrap}.dots button{height:25px;width:25px;border-radius:50%;background:var(--dot)}
 .dots button[aria-pressed=true]{outline:2px solid var(--dot);outline-offset:3px}
 .editor{background:#202e32;border-radius:14px;border:1px solid var(--line);overflow:hidden;min-width:0}
-.file{background:#182529;font-size:13px;color:var(--active)}.file span{border-top:2px solid var(--active);padding:14px 22px;background:#202e32}
+.file{display:flex;background:#182529;font-size:clamp(11px,1.5vw,13px);overflow-x:auto}
+.file button{font:inherit;color:var(--dim);border-top:2px solid transparent;padding:14px clamp(7px,1.4vw,22px);justify-content:center}
+.file button:hover{color:var(--cream)}
+.file button[aria-pressed=true]{color:var(--active);border-color:var(--active);background:#202e32}
 pre{line-height:1.9;color:#e1d6bc;padding:8px 24px;overflow:auto;font-size:clamp(12px,1.2vw,17px)}
 pre i{color:#859b92;font-style:normal}pre em{color:var(--active);font-style:normal}pre b{color:#a9cb87;font-weight:400}pre u{text-decoration:none;color:#d99bb8}
 footer>a{justify-self:end}footer{display:grid;grid-template-columns:1fr auto 1fr;padding:26px 0 38px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
@@ -128,7 +131,8 @@ nav .flex{gap:14px;font-size:13px}nav .repo,.section .hint{display:none}
 }
 @media(max-width:390px){nav .flex{gap:10px;font-size:12px}.brand{gap:4px;font-size:18px}}
 @media(prefers-reduced-motion:reduce){.tile{transition:none}}
-header{position:relative;isolation:isolate;background:#15272a;overflow:hidden}
+header{--overlap:clamp(88px,12vw,128px);padding-bottom:var(--overlap);margin-bottom:calc(-1 * var(--overlap));position:relative;isolation:isolate;background:#15272a;overflow:hidden}
+header::after{content:"";position:absolute;inset:56% 0 0;z-index:-1;background:linear-gradient(transparent,#101d2233 32%,#101d22cc 76%,var(--ink))}
 #land{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;z-index:-2}
 header:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101d22e8, #101d2288 32%, transparent 68%),linear-gradient(#101d2299,transparent 31%,transparent 60%,#101d22b8)}
 .hero{min-height:clamp(290px,24vw,390px);display:flex;flex-direction:column;justify-content:center;padding-bottom:20px}
@@ -141,7 +145,9 @@ header .round{justify-content:center;border-radius:50%;width:38px;height:38px;bo
 
 .wrap{width:min(90%,1440px);margin:auto}
 #scene,.tag{font-family:ui-monospace,monospace}
-.hero p{margin:16px 0 0}
+.hero p a{color:var(--mint);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#8bd2bb80}
+.hero p a:hover{text-decoration-color:currentColor}
+main{position:relative}
 #palette{border:0;margin:0;padding:42px 0}
 #wallpapers{border-top:1px solid var(--line);padding-top:42px;margin-top:0}
 .title h2{font-size:clamp(44px,6vw,94px);margin:0}
@@ -152,46 +158,69 @@ header .round{justify-content:center;border-radius:50%;width:38px;height:38px;bo
 #scene{font-size:11px;letter-spacing:1px;margin:0}
 }
 @media(max-width:370px){nav .flex{gap:8px;font-size:11px}.brand{font-size:16px}}
-#install{padding:36px 0;border-bottom:1px solid var(--line)}
-#install h2{margin:0}
-#install p{font-size:16px;max-width:none;margin:14px 0 22px;color:var(--dim)}
-.command{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;padding:18px 22px;background:#182529;border:1px solid var(--line);border-radius:14px}
-.command code{font:15px/1.6 monospace;overflow-wrap:anywhere;user-select:all}
-#copyInstall{background:var(--mint);color:var(--ink);font-size:14px;font-weight:650;padding:11px 15px;border-radius:9px}
-#copyInstall:hover{background:#9ce4c7}
+#install{display:flex;align-items:center;width:fit-content;max-width:100%;margin-top:20px;padding-left:12px;background:#101d22bf;border:1px solid #fff0d233;border-radius:9px;scroll-margin-top:32vh}
+#install code{font:12px/1.5 ui-monospace,monospace;overflow-wrap:anywhere;user-select:all;padding:8px 0}
+#copyInstall{flex:none;justify-content:center;align-self:stretch;width:42px;min-height:40px;color:var(--mint);border-radius:8px}
+#copyInstall:hover,#copyInstall:focus-visible{background:#8bd2bb26}
 @media(max-width:410px){nav{gap:6px}nav .flex{gap:9px;font-size:12px}.brand{font-size:16px;gap:3px}.brand svg{width:21px}}
 @media(max-width:350px){nav{flex-direction:column;gap:12px}nav .flex{gap:22px}}
 </style></head><body>
 <svg style="display:none"><symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4q0-1-2-1H5Q3 3 3 5v8q0 2 2 2h.5"/></symbol>
 </svg>
-<header id="top"><img id="land" alt=""><div class="wrap"><nav><div class="brand"><svg viewBox="0 0 32 32"><path id="brand-tree" d="M16 1 8 13h4L5 22h5l-5 6h22l-5-6h5l-7-9h4Z M16 11v20m-5-13 5 5 5-5"/></svg>Everforest <i>2.0</i></div><div class="flex"><a href="#install">Install</a><a href="#palette">Palette</a><a href="#wallpapers">Wallpapers</a><a class="repo" href="https://github.com/jopesh/omarchy-everforest-2.0-theme">GitHub ↗</a></div></nav>
-<div class="hero"><h1>Alpine <i>hues</i></h1><p>Deep pine shadows, soft mint greens, and the last warm light on the peaks.</p></div>
-<div class="between bottom"><span class="flex tag">Dark theme &nbsp; / &nbsp; 25 colors &nbsp; / &nbsp; 7 wallpapers</span>
+<header id="top"><img id="land" alt=""><div class="wrap"><nav><div class="brand"><svg viewBox="0 0 32 32"><path id="brand-tree" d="M16 1 8 13h4L5 22h5l-5 6h22l-5-6h5l-7-9h4Z M16 11v20m-5-13 5 5 5-5"/></svg>Everforest <i>2.0</i></div><div class="flex"><a href="#palette">Palette</a><a href="#wallpapers">Wallpapers</a><a class="repo" href="https://github.com/jopesh/omarchy-everforest-2.0-theme">GitHub ↗</a></div></nav>
+<div class="hero"><h1>Beyond the <i>pines</i></h1><p>A darker take on <a href="https://github.com/sainnhe/everforest">sainnhe’s Everforest</a> for Omarchy, with alpine hues ranging from deep pine to soft mint.</p>
+<div id="install"><code>omarchy theme install https://github.com/jopesh/omarchy-everforest-2.0-theme</code>
+<button class="flex" id="copyInstall" aria-label="Copy Omarchy install command" title="Copy Omarchy install command"><svg aria-hidden="true"><use href="#copy"/></svg></button></div>
+</div>
+<div class="between bottom"><span class="flex tag">25 colors &nbsp; / &nbsp; 7 wallpapers</span>
 <div class="flex"><button id="scene" aria-live="polite" title="View full wallpaper"></button><button class="round" id="prev" aria-label="Previous wallpaper"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><button class="round" id="next" aria-label="Next wallpaper"><svg><use href="#arrow"/></svg></button></div></div></div></header>
 <main>
-<section id="install">
-<h2>Install on <i>Omarchy</i></h2>
-<p>Run this command in your terminal to install and apply Everforest 2.0.</p>
-<div class="command"><code>omarchy theme install https://github.com/jopesh/omarchy-everforest-2.0-theme</code>
-<button class="flex" id="copyInstall"><svg aria-hidden="true"><use href="#copy"/></svg>Copy command</button></div>
-</section>
 <section id="palette"><div class="between"><h2>Palette</h2><div class="export"><button id="export" aria-expanded="false" aria-controls="downloads"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Export palette</button><div id="downloads" hidden></div></div></div><div class="between"><span class="mono">25 colors</span><div class="flex"><span class="flex note"><svg><use href="#copy"/></svg>Click a color to copy</span><div class="format" role="group" aria-label="Color format"><button aria-pressed="true">HEX</button><button aria-pressed="false">RGB</button><button aria-pressed="false">HSL</button></div></div></div>
 <div id="groups"></div>
 <section class="demo"><div><h2>In the editor</h2><p>Try a different accent in the code preview.</p><div class="dots" role="group" aria-label="Editor accent"></div></div>
-<div class="editor" style="--active:#8bd2bb"><div class="flex file mono"><span>forest.js</span></div>
-<pre><i>// A quiet morning by the lake</i>
+<div class="editor" style="--active:#8bd2bb"><div class="file mono" role="group" aria-label="Code examples">
+<button aria-pressed="true" aria-controls="forest">forest.js</button>
+<button aria-pressed="false" aria-controls="trail">trail.py</button>
+<button aria-pressed="false" aria-controls="lake">lake.css</button>
+<button aria-pressed="false" aria-controls="pine">pine.lua</button>
+</div>
+<pre id="forest"><i>// A quiet morning by the lake</i>
 <u>const</u> <em>forest</em> = {
   sky: <b>'daybreak'</b>,
   trees: [<b>'fir'</b>, <b>'pine'</b>],
   mist: <u>true</u>
 }
 
-<em>render</em>(forest)</pre></div></section>
+<em>render</em>(forest)</pre>
+<pre id="trail" hidden><i># Find the highest point</i>
+<u>def</u> <em>summit</em>(trail):
+    <u>return</u> <em>max</em>(trail, key=trail.get)
+
+<em>route</em> = {<b>"Lake"</b>: 860,
+         <b>"Pass"</b>: 1740}
+
+<em>print</em>(summit(route))</pre>
+<pre id="lake" hidden><i>/* Light on the water */</i>
+<em>.lake</em> {
+  <u>background</u>: <em>linear-gradient</em>(
+    <b>180deg</b>,
+    <b>#8bd2bb</b>,
+    <b>#202e32</b>
+  );
+}</pre>
+<pre id="pine" hidden><i>-- Pines along the ridge</i>
+<u>local</u> trees = {
+  <b>"fir"</b>, <b>"pine"</b>, <b>"spruce"</b>
+}
+
+<u>for</u> i, tree <u>in</u> <em>ipairs</em>(trees) <u>do</u>
+  <em>print</em>(i, tree)
+<u>end</u></pre></div></section>
 
 </section><div class="row title" id="wallpapers"><h2>From canopy <i>to lake</i></h2><small>Seven views of one valley</small></div>
 <section class="feature" id="view"><button id="open" aria-label="Enlarge wallpaper"><img id="hero" class="art" alt=""><span class="expand"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></button>
 <div class="info"><div aria-live="polite"><small id="chapter"></small><h2 id="name"></h2><p id="story"></p></div>
-<div class="actions"><a id="save" class="save" download><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download 5K WebP</a></div>
+<div class="actions"><a id="save" class="save" download><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download</a></div>
 <div class="tools"><div class="pair"></div><span class="mono" id="size"></span></div></div></section>
 <div class="row section" id="route"><h3>The route</h3><span>Use ← and → to move between scenes</span></div>
 <div id="grid"></div>
@@ -335,6 +364,13 @@ function update(){
  for(const b of document.querySelectorAll('.format button'))b.setAttribute('aria-pressed',b.textContent===format)
 }
 update();for(const b of document.querySelectorAll('.format button'))b.onclick=()=>{format=b.textContent;update()};
+const examples=document.querySelectorAll('.file button');
+for(const button of examples)button.onclick=()=>{
+ for(const example of examples){
+  example.setAttribute('aria-pressed',example===button);
+  document.getElementById(example.getAttribute('aria-controls')).hidden=example!==button;
+ }
+};
 for(const k of ('accent '+hues).split(' ')){
  const b=document.createElement('button');b.style.setProperty('--dot',palette[k]);b.title=label(k);b.setAttribute('aria-label',label(k));b.setAttribute('aria-pressed',k==='accent');
  b.onclick=()=>{$('.editor').style.setProperty('--active',palette[k]);for(const d of $('.dots').children)d.setAttribute('aria-pressed',d===b)};
