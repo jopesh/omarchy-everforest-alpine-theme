@@ -2,7 +2,7 @@
 
 A darker take on [Everforest](https://github.com/sainnhe/everforest) for [Omarchy](https://omarchy.org/), with deep blue-greens, warm cream text and mint accents.
 
-[Explore the palette and download all seven 5K wallpapers](https://jopesh.github.io/omarchy-everforest-alpine-theme/)
+[Explore the palette and download all seven 5K wallpapers](https://everforest-alpine.pages.dev/)
 
 ![Everforest Alpine in Neovim, btop, the terminal and Files](preview.png)
 
