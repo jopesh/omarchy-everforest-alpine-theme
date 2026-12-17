@@ -4,6 +4,8 @@ A darker take on [sainnhe’s Everforest](https://github.com/sainnhe/everforest)
 
 [Explore the palette and download all seven 5K wallpapers](https://everforest-alpine.pages.dev/)
 
+Prefer a light desktop? Try [Everforest Alpine Snow](https://github.com/jopesh/omarchy-everforest-alpine-snow-theme).
+
 ![Everforest Alpine in Neovim, btop, the terminal and Files](preview.png)
 
 ## Install
@@ -12,13 +14,19 @@ A darker take on [sainnhe’s Everforest](https://github.com/sainnhe/everforest)
 omarchy theme install https://github.com/jopesh/omarchy-everforest-alpine-theme
 ```
 
+You can install both variants and switch between them from the Omarchy theme menu.
+
 Already using Everforest 2.0? Run the command above to install Everforest Alpine alongside it. Your old installation and any local edits will stay in place.
 
 ## Wallpapers
 
-Follow the mist through the firs, over the pass and down to the lake. Each of the seven wallpapers includes a short intro and a seamless loop.
+Follow the mist through the firs, over the pass and down to the lake.
 
-![Tree Tops](backgrounds/1-Tree-Tops.webp)
+Each scene includes a 5120 × 2880 WebP still, a 4.5-second [intro](backgrounds/intros) and a seamless 12-second [loop](backgrounds/loops). Both videos are silent 4K H.264 at 24 fps.
+
+### Tree Tops
+
+![Firs rising above the morning mist](backgrounds/1-Tree-Tops.webp)
 
 | Above the Firs | High Saddle |
 | --- | --- |
